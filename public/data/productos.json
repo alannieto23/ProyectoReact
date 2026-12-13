@@ -1,0 +1,704 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "marca": "FENTY BEAUTY",
+      "tipo": "Fine Linez",
+      "precio": 25.0,
+      "tamaño": 25,
+      "img": "cepillo1.webp",
+      "descripcion": "Cepillo de cerdas finas para un acabado preciso y uniforme.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 2,
+      "marca": "Tangle Teezer",
+      "tipo": "Desenredante",
+      "precio": 20.0,
+      "tamaño": 10,
+      "img": "cepillo2.avif",
+      "descripcion": "Desenreda el cabello sin tirones, tanto en seco como en mojado.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 3,
+      "marca": "Denman",
+      "tipo": "Definidor de Rizos",
+      "precio": 18.0,
+      "tamaño": 22,
+      "img": "cepillo3.jpg",
+      "descripcion": "Define y separa los rizos para un resultado con más forma.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 4,
+      "marca": "GHD",
+      "tipo": "Cepillo volumen",
+      "precio": 25.5,
+      "tamaño": 45,
+      "img": "cepillo4.avif",
+      "descripcion": "Aporta cuerpo y volumen desde la raíz en el secado.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 5,
+      "marca": "AVEDA",
+      "tipo": "Cepillo de madera",
+      "precio": 35.0,
+      "tamaño": 26,
+      "img": "cepillo5.avif",
+      "descripcion": "Cepillo de madera que reparte los aceites naturales del cabello.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 6,
+      "marca": "GHD",
+      "tipo": "Cepillo secador",
+      "precio": 419.0,
+      "tamaño": 23,
+      "img": "cepillo6.avif",
+      "descripcion": "Seca y da forma a la vez para un peinado rápido y con brillo.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 7,
+      "marca": "FENTY HAIR",
+      "tipo": "3 en 1",
+      "precio": 16.5,
+      "tamaño": 21,
+      "img": "cepillo7.avif",
+      "descripcion": "Cepillo multiusos: desenreda, alisa y da volumen.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 8,
+      "marca": "HAIR RITUEL BY SISLEY",
+      "tipo": "Redondo",
+      "precio": 80.0,
+      "tamaño": 35,
+      "img": "cepillo8.webp",
+      "descripcion": "Cepillo redondo para conseguir ondas y un secado pulido.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 9,
+      "marca": "SEPHORA COLLECTION",
+      "tipo": "Cepillo de aire",
+      "precio": 69.0,
+      "tamaño": 24,
+      "img": "cepillo9.avif",
+      "descripcion": "Cepillo ventilado que acelera el secado y reduce el encrespamiento.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 10,
+      "marca": "TANGLE TEEZER",
+      "tipo": "Compacto",
+      "precio": 16.5,
+      "tamaño": 8,
+      "img": "cepillo10.avif",
+      "descripcion": "Versión compacta, ideal para llevar en el bolso.",
+      "categoria": {
+        "id": 1,
+        "nombre": "cepillos",
+        "label": "Cuerpo"
+      }
+    },
+    {
+      "id": 11,
+      "marca": "FENTY HAIR",
+      "tipo": "Estuche",
+      "precio": 55.0,
+      "tamaño": 400,
+      "img": "champu1.avif",
+      "descripcion": "Estuche de cuidado capilar con champú y acondicionador.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 12,
+      "marca": "OUAI",
+      "tipo": "Detox",
+      "precio": 14.8,
+      "tamaño": 350,
+      "img": "champu2.avif",
+      "descripcion": "Champú detox que elimina residuos y deja el cuero cabelludo limpio.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 13,
+      "marca": "KÉRASTASE",
+      "tipo": "Bain Nutri",
+      "precio": 34.2,
+      "tamaño": 300,
+      "img": "champu3.avif",
+      "descripcion": "Champú nutritivo para cabellos secos que aporta suavidad.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 14,
+      "marca": "GOA ORGANICS",
+      "tipo": "Graso",
+      "precio": 25.0,
+      "tamaño": 400,
+      "img": "champu4.avif",
+      "descripcion": "Champú purificante pensado para cabellos con tendencia grasa.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 15,
+      "marca": "GOA ORGANICS",
+      "tipo": "grueso",
+      "precio": 34.7,
+      "tamaño": 350,
+      "img": "champu5.webp",
+      "descripcion": "Champú para cabello grueso que lo deja más manejable.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 16,
+      "marca": "SOL DE JANEIRO",
+      "tipo": "reparador + fortalecedor",
+      "precio": 14.5,
+      "tamaño": 400,
+      "img": "champu6.avif",
+      "descripcion": "Repara y fortalece el cabello dañado con un aroma tropical.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 17,
+      "marca": "FENTY HAIR",
+      "tipo": "Reparador hidratante",
+      "precio": 16.0,
+      "tamaño": 500,
+      "img": "champu7.avif",
+      "descripcion": "Hidrata en profundidad y ayuda a reparar las puntas.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 18,
+      "marca": "OUAI",
+      "tipo": "Cabello y cuerpo",
+      "precio": 43.9,
+      "tamaño": 350,
+      "img": "champu8.avif",
+      "descripcion": "Gel 2 en 1 para lavar el cabello y el cuerpo.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 19,
+      "marca": "OUAI",
+      "tipo": "Cabello fino",
+      "precio": 35.2,
+      "tamaño": 400,
+      "img": "champu9.avif",
+      "descripcion": "Fórmula ligera que da volumen al cabello fino sin apelmazar.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 20,
+      "marca": "CHAMPO",
+      "tipo": "voluminizante",
+      "precio": 12.0,
+      "tamaño": 300,
+      "img": "champu10.webp",
+      "descripcion": "Champú voluminizante para un cabello con más cuerpo.",
+      "categoria": {
+        "id": 2,
+        "nombre": "champus",
+        "label": "Cabello"
+      }
+    },
+    {
+      "id": 21,
+      "marca": "BENEFIT COSMETICS",
+      "tipo": "Colorete líquido",
+      "precio": 32.5,
+      "tamaño": 30,
+      "img": "makeup1.avif",
+      "descripcion": "Colorete líquido que se difumina fácilmente para un tono natural.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 22,
+      "marca": "GUERLAIN",
+      "tipo": "Polvos iluminadores",
+      "precio": 60.0,
+      "tamaño": 10,
+      "img": "makeup2.avif",
+      "descripcion": "Polvos que aportan luminosidad y un acabado radiante.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 23,
+      "marca": "GUERLAIN",
+      "tipo": "Tratamiento con color protector",
+      "precio": 52.0,
+      "tamaño": 3,
+      "img": "makeup3.avif",
+      "descripcion": "Tratamiento con color que unifica el tono y protege la piel.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 24,
+      "marca": "SEPHORA COLLECTION",
+      "tipo": "Estrás Individuales",
+      "precio": 8.5,
+      "tamaño": 12,
+      "img": "makeup4.avif",
+      "descripcion": "Estrás adhesivos para dar un toque brillante al maquillaje.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 25,
+      "marca": "Clinique",
+      "tipo": "Bronceador",
+      "precio": 30.0,
+      "tamaño": 6,
+      "img": "makeup5.avif",
+      "descripcion": "Bronceador en polvo para un efecto bronceado natural.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 26,
+      "marca": "GUERLAIN",
+      "tipo": "barra de labios",
+      "precio": 49.9,
+      "tamaño": 1,
+      "img": "makeup6.avif",
+      "descripcion": "Barra de labios de color intenso y textura cremosa.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 27,
+      "marca": "ARMANI",
+      "tipo": "Fondo de Maquillaje",
+      "precio": 60.0,
+      "tamaño": 118,
+      "img": "makeup7.avif",
+      "descripcion": "Fondo de maquillaje ligero con acabado natural.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 28,
+      "marca": "rem beauty",
+      "tipo": "colorete iluminador",
+      "precio": 38.0,
+      "tamaño": 30,
+      "img": "makeup8.avif",
+      "descripcion": "Colorete con efecto iluminador para dar vida al rostro.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 29,
+      "marca": "givenchy",
+      "tipo": "correccion de rojeces",
+      "precio": 54.0,
+      "tamaño": 8,
+      "img": "makeup9.webp",
+      "descripcion": "Corrector de color verde que neutraliza las rojeces.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 30,
+      "marca": "prada",
+      "tipo": "corrector",
+      "precio": 38.5,
+      "tamaño": 15,
+      "img": "makeup10.avif",
+      "descripcion": "Corrector de alta cobertura para ojeras e imperfecciones.",
+      "categoria": {
+        "id": 3,
+        "nombre": "makeup",
+        "label": "Maquillaje"
+      }
+    },
+    {
+      "id": 31,
+      "marca": "Chanel",
+      "tipo": "N5 (Mujer)",
+      "precio": 150.0,
+      "tamaño": 100,
+      "img": "perfume1.avif",
+      "descripcion": "Fragancia floral y elegante, un clásico atemporal.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 32,
+      "marca": "Chanel",
+      "tipo": "Splendide",
+      "precio": 80.0,
+      "tamaño": 50,
+      "img": "perfume2.avif",
+      "descripcion": "Perfume luminoso con notas florales y frescas.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 33,
+      "marca": "Giorgio Armani",
+      "tipo": "Acqua di Gio (Hombre)",
+      "precio": 85.5,
+      "tamaño": 75,
+      "img": "perfume3.webp",
+      "descripcion": "Fragancia fresca y marina para el día a día.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 34,
+      "marca": "Carolina Herrera",
+      "tipo": "Good Girl (Mujer)",
+      "precio": 110.0,
+      "tamaño": 80,
+      "img": "perfume4.avif",
+      "descripcion": "Perfume floral y dulce con un toque intenso.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 35,
+      "marca": "Paco Rabanne",
+      "tipo": "1 Million (Hombre)",
+      "precio": 78.0,
+      "tamaño": 100,
+      "img": "perfume5.avif",
+      "descripcion": "Fragancia especiada y cálida con carácter.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 36,
+      "marca": "Yves Saint Laurent",
+      "tipo": "Libre (Mujer)",
+      "precio": 105.0,
+      "tamaño": 90,
+      "img": "perfume6.avif",
+      "descripcion": "Perfume floral con notas de lavanda y un fondo cálido.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 37,
+      "marca": "Hugo Boss",
+      "tipo": "Boss Bottled (Hombre)",
+      "precio": 72.0,
+      "tamaño": 100,
+      "img": "perfume7.webp",
+      "descripcion": "Fragancia amaderada y elegante para hombre.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 38,
+      "marca": "Lancôme",
+      "tipo": "La Vie Est Belle (Mujer)",
+      "precio": 98.0,
+      "tamaño": 75,
+      "img": "perfume8.avif",
+      "descripcion": "Perfume dulce y gourmand con notas florales.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 39,
+      "marca": "Versace",
+      "tipo": "Eros (Hombre)",
+      "precio": 82.0,
+      "tamaño": 100,
+      "img": "perfume9.avif",
+      "descripcion": "Fragancia fresca y amaderada con un toque de menta.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 40,
+      "marca": "Marc Jacobs",
+      "tipo": "Perfect",
+      "precio": 88.0,
+      "tamaño": 50,
+      "img": "perfume10.webp",
+      "descripcion": "Perfume floral y fresco, alegre y optimista.",
+      "categoria": {
+        "id": 4,
+        "nombre": "perfume",
+        "label": "Perfume"
+      }
+    },
+    {
+      "id": 41,
+      "marca": "Anua",
+      "tipo": "Limpiador Purificante",
+      "precio": 14.5,
+      "tamaño": 473,
+      "img": "skincare1.avif",
+      "descripcion": "Limpiador suave que elimina impurezas sin resecar.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 42,
+      "marca": "Anua",
+      "tipo": "Tónico Iluminador",
+      "precio": 17.8,
+      "tamaño": 30,
+      "img": "skincare2.avif",
+      "descripcion": "Tónico que hidrata y aporta luminosidad a la piel.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 43,
+      "marca": "CAUDALIE",
+      "tipo": "Set Serum & Gelatina",
+      "precio": 29.5,
+      "tamaño": 50,
+      "img": "skincare3.avif",
+      "descripcion": "Set de sérum y gel hidratante para una piel fresca.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 44,
+      "marca": "AESTURA",
+      "tipo": "Limpiador en espuma",
+      "precio": 16.0,
+      "tamaño": 50,
+      "img": "skincare4.avif",
+      "descripcion": "Espuma limpiadora suave para pieles sensibles.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 45,
+      "marca": "BYOMA",
+      "tipo": "Gel limpiador",
+      "precio": 12.0,
+      "tamaño": 14,
+      "img": "skincare5.avif",
+      "descripcion": "Gel limpiador que respeta la barrera natural de la piel.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 46,
+      "marca": "Biodance",
+      "tipo": "Mascarilla iluminadora",
+      "precio": 25.5,
+      "tamaño": 500,
+      "img": "skincare6.avif",
+      "descripcion": "Mascarilla que aporta luminosidad e hidratación.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 47,
+      "marca": "Biodance",
+      "tipo": "Mascarilla calmante",
+      "precio": 24.0,
+      "tamaño": 50,
+      "img": "skincare7.avif",
+      "descripcion": "Mascarilla calmante para pieles irritadas o sensibles.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 48,
+      "marca": "NUXE",
+      "tipo": "Desmaquillante ojos y labios",
+      "precio": 28.5,
+      "tamaño": 50,
+      "img": "skincare8.avif",
+      "descripcion": "Desmaquillante bifásico para ojos y labios.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 49,
+      "marca": "DIOR",
+      "tipo": "Loción de rostro",
+      "precio": 42.0,
+      "tamaño": 15,
+      "img": "skincare9.avif",
+      "descripcion": "Loción que hidrata y prepara la piel del rostro.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    },
+    {
+      "id": 50,
+      "marca": "SISLEY",
+      "tipo": "Limpiador facial",
+      "precio": 94.0,
+      "tamaño": 118,
+      "img": "skincare10.avif",
+      "descripcion": "Limpiador facial que deja la piel limpia y suave.",
+      "categoria": {
+        "id": 5,
+        "nombre": "skincare",
+        "label": "Tratamiento"
+      }
+    }
+  ]
+}
